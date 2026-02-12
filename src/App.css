@@ -1,0 +1,17 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--text);
+  background-color: var(--bg);
+  width: 100dvw;
+  height: 100dvh;
+}
+
+.card {
+  display: grid;
+  place-items: center;
+  width: 500px;
+  height: 200px;
+  background-color: var(--card);
+}
